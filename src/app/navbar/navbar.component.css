@@ -1,0 +1,50 @@
+/* Estilo general del navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* Espaciador central para distribuir elementos */
+.spacer {
+  flex: 1;
+}
+
+/* Estilo del título */
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Estilo del mensaje de bienvenida */
+.welcome-message {
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+/* Botón de administración */
+button[mat-raised-button] {
+  margin: 0 8px;
+}
+
+/* Colores y hover */
+button[mat-raised-button][color="primary"] {
+  background-color: #1976d2;
+  color: white;
+}
+
+button[mat-raised-button][color="accent"] {
+  background-color: #f57c00;
+  color: white;
+}
+
+button[mat-raised-button][color="warn"] {
+  background-color: #1eaabd;
+  color: white;
+}
+
+button[mat-raised-button]:hover {
+  opacity: 0.9;
+}

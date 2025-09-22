@@ -1,0 +1,84 @@
+.juegos-container {
+  max-width: 1200px; /* Maximum width for the container */
+  margin: 20px auto; /* Center the container with top/bottom margin */
+  padding: 30px; /* Padding for a spacious layout */
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb); /* Soft blue gradient background */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+h1 {
+  text-align: center;
+  color: #0d47a1; /* Dark blue for the title */
+  margin-bottom: 30px; /* Space below the title */
+  font-size: 2.5em; /* Larger font size for emphasis */
+}
+
+.no-juegos {
+  text-align: center;
+  color: #0d47a1; /* Dark blue for the message */
+  font-size: 18px; /* Font size for no games message */
+  margin-top: 40px; /* Space above the message */
+}
+
+.juegos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); /* Responsive grid layout */
+  gap: 30px; /* Increased gap between cards */
+}
+
+.juego-card {
+  background-color: white; /* White background for the card */
+  border-radius: 8px; /* Rounded corners */
+  overflow: hidden; /* Prevents content overflow */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Deeper shadow for better separation */
+  transition: transform 0.2s; /* Smooth transition for hover effect */
+  position: relative; /* For absolute positioning of hover effects */
+}
+
+.juego-card:hover {
+  transform: translateY(-4px); /* Slight lift on hover for emphasis */
+}
+
+.juego-image-container {
+  width: 100%;
+  height: 160px; /* Fixed height for images */
+  overflow: hidden; /* Prevents overflow */
+  position: relative; /* Allows absolute positioning for overlay */
+}
+
+.juego-image-container img {
+  width: 100%; /* Image takes full width */
+  height: 100%; /* Image takes full height */
+  object-fit: cover; /* Covers the container while maintaining aspect ratio */
+  transition: transform 0.3s; /* Smooth transition for image hover effect */
+}
+
+.juego-card:hover .juego-image-container img {
+  transform: scale(1.05); /* Scale image on hover */
+}
+
+mat-card {
+  padding: 15px; /* Padding inside the card */
+}
+
+mat-card-title {
+  font-weight: bold; /* Bold title */
+  font-size: 1.5em; /* Slightly larger font size for title */
+  color: #025adf; /* Dark blue for title */
+}
+
+mat-card-subtitle {
+  color: rgb(17, 114, 24); /* Dark color for price */
+  font-size: 1.1em; /* Slightly larger font size for price */
+}
+
+mat-card-content {
+  font-size: 14px; /* Adjust font size for content */
+  color: rgb(0, 0, 0); /* Darker color for content text */
+  line-height: 1.5; /* Better line spacing for readability */
+}
+
+.juego-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); /* Enhanced shadow on hover */
+}
